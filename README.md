@@ -1,5 +1,7 @@
 # Project Scoper
 
+A solo portfolio project, not a client product.
+
 Paste a rough project brief (an idea, a client email, call notes or a WhatsApp chat) and get a structured scope back:
 features sorted by priority, integrations, risks, a delivery plan, and a price and timeline range for a first version
 and the full build. Visitors can download the scope as a PDF or book a call, which saves the lead and emails it to the
